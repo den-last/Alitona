@@ -1,0 +1,106 @@
+.advantages {
+  &-wrap {
+    gap: 43px;
+    align-items: flex-start;
+    // padding: 60px 0 80px;
+    @media screen and (max-width: 767px) {
+      //   padding: 40px 0 60px;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .icon-wrap {
+      width: auto;
+      height: 90px;
+      //   border: 1px solid red;
+
+      @media screen and (max-width: 992px) {
+        width: 80px;
+        height: 80px;
+        min-width: 80px;
+      }
+
+      .icon {
+        height: 100%;
+        width: auto;
+      }
+    }
+
+    .title {
+      text-align: center;
+      font-weight: 600;
+    }
+  }
+
+  &-card {
+    gap: 22px;
+    max-width: 23%;
+    @media screen and (max-width: 767px) {
+      max-width: 300px;
+    }
+  }
+}
+.directions {
+  //     background-image: url(/img/bg_gold.png);
+  //     background-size: auto 100%;
+  //   background-repeat: no-repeat;
+  //   background-position: right;
+
+  &__container {
+    position: relative;
+  }
+  .decor {
+    position: absolute;
+    top: 80px;
+    right: -80px;
+    height: 120%;
+    z-index: -1;
+    @media screen and (max-width: 767px) {
+        height: 100%;
+    }
+  }
+  &-wrap {
+    gap: 40px;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    @media screen and (max-width: 1365px) {
+      gap: 20px;
+    }
+    @media screen and (max-width: 767px) {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .icon-wrap {
+      width: 90px;
+      min-width: 90px;
+      height: 90px;
+      @media screen and (max-width: 992px) {
+        width: 80px;
+        height: 80px;
+        min-width: 80px;
+      }
+
+      .icon {
+        height: 100%;
+        width: 100%;
+        object-fit: contain;
+      }
+    }
+    h4 {
+      margin-bottom: 8px;
+    }
+    .title {
+      text-align: center;
+    }
+  }
+
+  &-card {
+    gap: 15px;
+    max-width: 48%;
+    @media screen and (max-width: 767px) {
+        width: 100%;
+      max-width: 400px;
+    }
+  }
+}

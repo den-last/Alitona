@@ -1,0 +1,46 @@
+.header {
+  padding: 10px 0;
+  @media screen and (max-width: 992px) {
+    padding: 10px 0;
+  }
+  .logo {
+    height: 70px;
+    @media screen and (max-width: 992px) {
+        height: 40px;
+      }
+    img {
+      height: 100%;
+    }
+  }
+  &__container {
+    gap: 20px;
+  }
+  .menu-desk {
+    gap: 15px;
+  }
+  .menu-elem {
+    gap: 8px;
+  }
+  a.menu-elem {
+    .txt {
+      transition: 0.3s;
+    }
+    &:hover {
+      .txt {
+        transition: 0.3s;
+        color: $yell;
+      }
+    }
+  }
+  .mob-menu-start {
+    position: relative;
+    z-index: 200;
+  }
+}
+.menu-mob {
+    gap: 16px;
+    padding-top: 30px;
+    .menu-elem {
+        gap: 8px;
+    }
+}

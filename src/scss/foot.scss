@@ -1,0 +1,44 @@
+.footer {
+  padding: 10px 0;
+  @media screen and (max-width: 992px) {
+    padding: 10px 0;
+  }
+  .logo {
+    height: 60px;
+    @media screen and (max-width: 992px) {
+        height: 40px;
+      }
+    img {
+      height: 100%;
+      // filter: brightness(0);
+      // opacity: .8;
+    }
+  }
+  &__container {
+    gap: 20px;
+    @media screen and (max-width: 480px) {
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+  }
+  .menu-desk {
+    gap: 15px;
+    
+  }
+  .menu-elem {
+    gap: 8px;
+  }
+  a.menu-elem {
+    .txt {
+      transition: 0.3s;
+    }
+    &:hover {
+      .txt {
+        transition: 0.3s;
+        color: $yell;
+      }
+    }
+  }
+
+}

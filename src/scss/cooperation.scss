@@ -1,0 +1,24 @@
+.cooperation {
+    background-color: $green;
+    .txt-wrap {
+        font-size: 20px;
+
+        @media screen and (max-width: 992px) {
+            
+            font-size: 16px;
+          }
+    }
+}
+.form-wrap {
+    width: 800px;
+    @media screen and (max-width: 992px) {
+        width: 100%;
+    }
+}
+.form {
+    width: 100%;
+    gap: 30px;
+    @media screen and (max-width: 992px) {
+        gap: 20px;
+    }
+}
